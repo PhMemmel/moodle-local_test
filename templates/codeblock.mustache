@@ -1,0 +1,17 @@
+{{!
+    @template local_test/codeblock_escaped
+
+    Example code block with double-mustache (escaped) rendering.
+    Code is passed as plain text and mustache escapes it automatically.
+
+    Context variables required for this template:
+    * language - The language class (e.g. "php", "javascript", "python")
+    * code - The code content to display (will be HTML-escaped by mustache)
+
+    Example context (json):
+    { "language": "php", "code": "$greeting = 'Hello World';\necho $greeting;" }
+}}
+<div class="codehighlighter-test-wrapper">
+    <h4>Code Highlighter Test (escaped): {{language}}</h4>
+    <pre class="language-{{language}}"><code>{{code}}</code></pre>
+</div>
